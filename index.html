@@ -833,6 +833,28 @@ body,body *{font-size-adjust:var(--fsa,none)}
 #ovrail #ovchips{order:1;display:flex;flex-direction:column;gap:4px;overflow:visible;flex:none!important;padding:0}
 #ovrail #ovchips .chip{width:100%;justify-content:flex-start;text-align:left;white-space:normal;line-height:1.25;padding:7px 10px;border-radius:10px;font-size:13px;word-break:keep-all}
 @media (max-width:640px){#ovrail{width:76px;padding:8px 5px;gap:6px}#ovrail #ovchips .chip{font-size:11.5px;padding:6px 7px}#ovrail .ovdir button{font-size:11px}}
+/* 폰 세로: 시대 버튼은 위 가로 줄, 연대표는 세로로만 움직이고 글씨 작게, 그리기 막대는 오른쪽 세로 줄 */
+@media (max-width:640px){
+#v-ov.railed:not([hidden]){flex-direction:column}
+#v-ov.railed #ovread{flex:1 1 0;min-height:0;min-width:0}
+#ovrail{width:auto!important;flex-direction:row!important;align-items:center;padding:6px 8px!important;gap:6px!important;border-right:0!important;border-bottom:1px solid var(--rule);overflow-x:auto!important;overflow-y:hidden!important;-webkit-overflow-scrolling:touch}
+#ovrail #ovchips{flex-direction:row!important;flex-wrap:nowrap!important;gap:5px!important}
+#ovrail #ovchips .chip{width:auto!important;white-space:nowrap!important;flex:none;padding:5px 10px!important;border-radius:999px!important;font-size:12px!important}
+#v-ov #ovscroll{overflow-x:hidden!important;touch-action:pan-y}
+#v-ov #ovread{overflow-x:hidden!important;touch-action:pan-y}
+#v-ov .hzn{font-size:11px}
+#v-ov .hzyr{font-size:11px!important}
+#v-ov .hzrg:not(.hzrg2){font-size:13px!important}
+#v-ov .hzrg2{font-size:10.5px!important}
+#v-ov .hzrg2.thin{font-size:9px!important}
+#v-ov .hzx{font-size:13px}
+#v-ov .hzmo{font-size:9.5px}
+#drawbar{left:auto!important;right:6px!important;top:calc(var(--toph,56px) + 52px)!important;bottom:auto!important;border-radius:18px!important;padding:6px 4px!important;max-height:calc(100dvh - var(--toph,56px) - 140px)}
+#drawbar .dbrow{flex-direction:column!important;overflow-x:hidden!important;overflow-y:auto!important;max-width:none!important;max-height:calc(100dvh - var(--toph,56px) - 152px)}
+#drawbar .dbt,#drawbar .dbw,#drawbar .dbc,#drawbar .dbur,#drawbar .dbem{flex-direction:column!important;display:flex!important}
+#drawbar .dbsep{width:26px!important;height:1px!important;margin:2px 0!important}
+#drawbar .dbgrip{display:none}
+}
 
 /* 구조도: 주제마다 색 다른 카드 + 제목 색 포인트 + 칸마다 상자 */
 .trcard{--trc:var(--seal);margin:0 0 22px;padding:18px 20px 20px;border-radius:18px;background:color-mix(in srgb,var(--trc) 6%,var(--panel));border:1px solid color-mix(in srgb,var(--trc) 22%,var(--rule));box-shadow:0 1px 0 color-mix(in srgb,var(--trc) 10%,transparent)}
